@@ -2102,7 +2102,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "...:MTS-101-F1"
 			(at 111.76 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -2182,7 +2182,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "...:MTS-101-F1"
 			(at 111.76 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -2262,7 +2262,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "...:MTS-101-F1"
 			(at 111.76 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -2342,7 +2342,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "...:MTS-101-F1"
 			(at 111.76 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -2422,7 +2422,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "...:MTS-101-F1"
 			(at 111.76 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -2502,7 +2502,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "...:MTS-101-F1"
 			(at 111.76 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -2682,7 +2682,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "...:MTS-101-F1"
 			(at 111.76 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -2762,7 +2762,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "...:MTS-101-F1"
 			(at 111.76 86.36 0)
 			(hide yes)
 			(show_name no)
